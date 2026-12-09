@@ -11,6 +11,10 @@ Dies ist ein **Fork** von [`puLsar-Dev42/DataAnalyst_Aug.24`](https://github.com
 
 **Die Gruppe** — laut Foliensatz, Folie 1 und 16: Bernardo, Birol, Dorian, Michael.
 
+### Wessen Arbeit die Modellierung ist
+
+**Das KNIME-Modell und die Modellierung stammen von Michael Matthiesen.** Der Commit `dc67ba2` (2025-06-01) veröffentlicht die Workflow-Datei im Gruppen-Repository; er belegt keine Autorschaft am Modell. Die Workflow-Metadaten (`authored-by = "Admin"`) nennen den zuletzt Speichernden, nicht den Urheber — genau wie `git blame` den letzten Bearbeiter nennt. Die vier Verfahren, die Kennzahlen und die Baseline sind Michaels Arbeit.
+
 ### Wo die eigene Arbeit liegt
 
 Nicht hier, sondern in [`Ameroras/IHK_Pruefung`](https://github.com/Ameroras/IHK_Pruefung) (Dorian Ratzmer), dort als **24 Commits unter `Stringsdaemon <pingarron.cardenas.bernardo@gmail.com>`**:
@@ -19,16 +23,16 @@ Nicht hier, sondern in [`Ameroras/IHK_Pruefung`](https://github.com/Ameroras/IHK
 |---|---|
 | Power BI Dashboard | `53232e1` legt `IHK-Prüfung_Bernardo.pbix` an, `2780c77` die Farbpaletten, `91e6c4f` die letzten Korrekturen |
 | Präsentationsfoliensatz | `8e62a6c` legt `Power Point/FlexAppeal_churnanalyse_Gruppe1.pptx` an, `dfa70e9` arbeitet weiter daran |
-| KNIME-Workflow, veröffentlicht | `dc67ba2` am 2025-06-01 um 19:15 — drei Minuten nach der letzten lokalen Speicherung um 19:12:45 |
-| Projektdokumentation | `cc3751b` legt `FlexAppeal_Datenanalyse_Dokumentation.docx` an |
+| Projektdokumentation, Mitwirkung | `cc3751b` legt `FlexAppeal_Datenanalyse_Dokumentation.docx` an |
 
 ### Was dieser Fork nicht behauptet
 
 - keine Autorschaft an den 57 Commits dieses Original-Repositories
-- keine Alleinautorschaft am KNIME-Modell, an der Pipeline oder am Bericht
+- **keine Autorschaft am KNIME-Modell, an der Modellierung oder an der Pipeline**
+- keine Alleinautorschaft am Bericht
 - keine prozentuale Aufteilung der Arbeit — dafür existiert kein Artefakt
 
-### Kennzahlen — aus den Dateien des Originals, nicht neu berechnet
+### Kennzahlen — Ergebnisse der Gruppe, nicht eigene
 
 - Datensatz: **4.000 Mitgliedsdatensätze**, 14 Variablen, keine fehlenden Werte
 - Einheit der Analyse: **eine Zeile = ein Mitgliedsdatensatz in einer Momentaufnahme** (keine Nutzer-Zeitreihe)
