@@ -7,25 +7,26 @@
 
 Dies ist ein **Fork** von [`puLsar-Dev42/DataAnalyst_Aug.24`](https://github.com/puLsar-Dev42/DataAnalyst_Aug.24) (letzter Push im Original: 2025-07-20), erstellt am 2026-12-09.
 
-**Das Original ist eine vierköpfige IHK-Gruppenarbeit** (Data Analyst, Kurs August 2024) zur Mitgliederabwanderung im fiktiven Fitnessstudio FlexAppeal. Das Repository gehört **Michael Matthiesen** (`puLsar-Dev42`); **alle 57 Commits** stammen von ihm. Dieser Fork belegt keine Autorschaft an diesem Code.
+**Das Original ist eine vierköpfige IHK-Gruppenarbeit** (Data Analyst, Kurs August 2024) zur Mitgliederabwanderung im fiktiven Fitnessstudio FlexAppeal. Das Repository gehört **Michael Matthiesen** (`puLsar-Dev42`); **alle 57 Commits dieses Repositories** stammen von ihm. Die Gruppenarbeit liegt verteilt über zwei Repositories zweier Kommilitonen.
 
 **Die Gruppe** — laut Foliensatz, Folie 1 und 16: Bernardo, Birol, Dorian, Michael.
 
+### Wo die eigene Arbeit liegt
+
+Nicht hier, sondern in [`Ameroras/IHK_Pruefung`](https://github.com/Ameroras/IHK_Pruefung) (Dorian Ratzmer), dort als **24 Commits unter `Stringsdaemon <pingarron.cardenas.bernardo@gmail.com>`**:
+
+| Bereich | Beleg im Commit-Verlauf |
+|---|---|
+| Power BI Dashboard | `53232e1` legt `IHK-Prüfung_Bernardo.pbix` an, `2780c77` die Farbpaletten, `91e6c4f` die letzten Korrekturen |
+| Präsentationsfoliensatz | `8e62a6c` legt `Power Point/FlexAppeal_churnanalyse_Gruppe1.pptx` an, `dfa70e9` arbeitet weiter daran |
+| KNIME-Workflow, veröffentlicht | `dc67ba2` am 2025-06-01 um 19:15 — drei Minuten nach der letzten lokalen Speicherung um 19:12:45 |
+| Projektdokumentation | `cc3751b` legt `FlexAppeal_Datenanalyse_Dokumentation.docx` an |
+
 ### Was dieser Fork nicht behauptet
 
-- keine Autorschaft an den 57 Commits des Originals
-- keine Alleinautorschaft an Analyse, Pipeline oder Dashboard
+- keine Autorschaft an den 57 Commits dieses Original-Repositories
+- keine Alleinautorschaft am KNIME-Modell, an der Pipeline oder am Bericht
 - keine prozentuale Aufteilung der Arbeit — dafür existiert kein Artefakt
-
-### Was sich belegen lässt
-
-| Gegenstand | Beleg |
-|---|---|
-| Mitwirkung an der Abschlusspräsentation | `docProps/core.xml` des Foliensatzes: `cp:lastModifiedBy = Bernardo Pingarron`, zuletzt geändert 2025-06-02 |
-| Nennung als Vortragender | Foliensatz Folie 1 und 16: „Vorstellung von: Bernardo, Birol, Dorian, Michael" |
-| KNIME-Workflow, auf lokalem Rechner gebaut | Workflow-Metadaten `created_by = 4.7.8.v202312111527`, erstellt 2025-05-31, zuletzt bearbeitet 2025-06-01; 41 Knoten, identischer Knotenbestand wie die Datei im Original |
-
-Die Autorschaft am KNIME-Workflow ist damit **nicht über die Commit-Historie bewiesen**, sondern über die Herkunft des Artefakts. Diese Einschränkung steht hier absichtlich offen.
 
 ### Kennzahlen — aus den Dateien des Originals, nicht neu berechnet
 
