@@ -15,20 +15,23 @@ Dies ist ein **Fork** von [`puLsar-Dev42/DataAnalyst_Aug.24`](https://github.com
 
 **Das KNIME-Modell und die Modellierung stammen von Michael Matthiesen.** Der Commit `dc67ba2` (2025-06-01) veröffentlicht die Workflow-Datei im Gruppen-Repository; er belegt keine Autorschaft am Modell. Die Workflow-Metadaten (`authored-by = "Admin"`) nennen den zuletzt Speichernden, nicht den Urheber — genau wie `git blame` den letzten Bearbeiter nennt. Die vier Verfahren, die Kennzahlen und die Baseline sind Michaels Arbeit.
 
-### Wo die eigene Arbeit liegt
+### Wo eigene Beiträge liegen
 
 Nicht hier, sondern in [`Ameroras/IHK_Pruefung`](https://github.com/Ameroras/IHK_Pruefung) (Dorian Ratzmer), dort als **24 Commits unter `Stringsdaemon <pingarron.cardenas.bernardo@gmail.com>`**:
 
-| Bereich | Beleg im Commit-Verlauf |
-|---|---|
-| Power BI Dashboard | `53232e1` legt `IHK-Prüfung_Bernardo.pbix` an, `2780c77` die Farbpaletten, `91e6c4f` die letzten Korrekturen |
-| Präsentationsfoliensatz | `8e62a6c` legt `Power Point/FlexAppeal_churnanalyse_Gruppe1.pptx` an, `dfa70e9` arbeitet weiter daran |
-| Projektdokumentation, Mitwirkung | `cc3751b` legt `FlexAppeal_Datenanalyse_Dokumentation.docx` an |
+| Bereich | Beleg im Commit-Verlauf | Umfang |
+|---|---|---|
+| Power BI Dashboard | `53232e1` legt `IHK-Prüfung_Bernardo.pbix` an, `2780c77` die Farbpaletten, `91e6c4f` die letzten Korrekturen | eigene Datei, vollständig eigene Arbeit |
+| Präsentationsfoliensatz | `8e62a6c` bringt den Foliensatz ins Repository, `dfa70e9` kürzt ihn | **Mitwirkung, keine Autorschaft** — siehe unten |
+| Projektdokumentation | `cc3751b` legt `FlexAppeal_Datenanalyse_Dokumentation.docx` an | Mitwirkung |
+
+**Zum Foliensatz:** Die Datei wurde am 2025-03-11 von einer dritten Person angelegt (Metadaten `dc:creator`) und erreichte Revision 17, bevor sie ins Repository kam — sie kam mit 20 Folien an und wurde auf 16 gekürzt. Eigenständig ergänzt wurden die Auswertungs-Screenshots (EDA, Korrelationsmatrix, Modellbewertung, Baseline, Vertragsstatus) und die Foliengestaltung. Die Urheberschaft am Foliensatz wird hier nicht beansprucht.
 
 ### Was dieser Fork nicht behauptet
 
 - keine Autorschaft an den 57 Commits dieses Original-Repositories
-- **keine Autorschaft am KNIME-Modell, an der Modellierung oder an der Pipeline**
+- keine Autorschaft am KNIME-Modell, an der Modellierung oder an der Pipeline
+- keine Autorschaft am Foliensatz
 - keine Alleinautorschaft am Bericht
 - keine prozentuale Aufteilung der Arbeit — dafür existiert kein Artefakt
 
