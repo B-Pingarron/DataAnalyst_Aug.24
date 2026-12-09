@@ -25,7 +25,7 @@ Nicht hier, sondern in [`Ameroras/IHK_Pruefung`](https://github.com/Ameroras/IHK
 | Präsentationsfoliensatz | `8e62a6c` bringt den Foliensatz ins Repository, `dfa70e9` kürzt ihn | **Mitwirkung, keine Autorschaft** — siehe unten |
 | Projektdokumentation | `cc3751b` legt `FlexAppeal_Datenanalyse_Dokumentation.docx` an | Mitwirkung |
 
-**Zum Foliensatz:** Die Datei wurde am 2025-03-11 von einer dritten Person angelegt (Metadaten `dc:creator`) und erreichte Revision 17, bevor sie ins Repository kam — sie kam mit 20 Folien an und wurde auf 16 gekürzt. Eigenständig ergänzt wurden die Auswertungs-Screenshots (EDA, Korrelationsmatrix, Modellbewertung, Baseline, Vertragsstatus) und die Foliengestaltung. Die Urheberschaft am Foliensatz wird hier nicht beansprucht.
+**Zum Foliensatz:** Die Ausgangsdatei stammt aus einer anderen IHK-Gruppe und einem anderen Projekt. Auf dieser Grundlage wurden sämtliche Inhalte ersetzt, der Umfang von 20 auf 16 Folien gekürzt, die Auswertungs-Screenshots (EDA, Korrelationsmatrix, Modellbewertung, Baseline, Vertragsstatus) und eigene Folienhintergründe ergänzt. Die Gestaltung des Ausgangsdokuments und die Urheberschaft am Foliensatz werden hier nicht beansprucht.
 
 ### Was dieser Fork nicht behauptet
 
